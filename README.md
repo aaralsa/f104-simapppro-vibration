@@ -1,19 +1,8 @@
 # F-104 Starfighter — WinWing Vibration Support
 
-The missile with a man in it — now with feedback. This adds the **F-104**
-(Aerges' Starfighter, flyable as the F-104G) to WinWing SimAppPro's vibration
-system, so your WinWing stick and throttle shake with:
-
-- 🌀 **AoA buffet** — worth having in a jet that bites this hard
-- 💥 **Weapon release and cannon fire**
-- 🛬 **Gear travel and touchdown**
-- 💨 **Speedbrakes, control surfaces and G-loading**
-
-WinWing hasn't added the new F-104 yet, so it doesn't appear in SimAppPro.
-This project fixes that with a small, fully reversible setup — the F-104
-starts with **WinWing's own default jet vibration curves** (the same ones the
-Mirage F1, F-5E and MiG-21bis ship with), and if you already have tuned
-curves for another jet, a copy of those becomes your starting point.
+Adds the **F-104** (Aerges' Starfighter, flyable as the F-104G) to WinWing
+SimAppPro's vibration system for DCS World. WinWing doesn't support it yet,
+so it doesn't appear in SimAppPro. The setup is small and fully reversible.
 
 > Fan project — not affiliated with WinWing or Aerges, and no WinWing or
 > Aerges files are included. Everything is set up from files already in
@@ -90,7 +79,7 @@ Everything is reversible in two minutes:
 
 ## Credits
 
-- Research and testing: MichaelJackson3010
+- Research and testing: aaralsa
 - Reverse engineering done with Claude (Anthropic)
 - Thanks to Aerges for the Starfighter and WinWing for hardware that shakes
 

@@ -1,18 +1,8 @@
 # F-104 Starfighter — WinWing Vibration Support
 
-> ⚠️ **Untested — testers wanted.** This installer has been written but has
-> **not been run or tested yet**, not even once. It uses the same method as
-> the working [F-14B(U)](https://github.com/aaralsa/f14bu-simapppro-vibration)
-> and [F-100D](https://github.com/aaralsa/f100d-simapppro-vibration) versions,
-> but until someone confirms it, treat it as experimental. It makes a backup
-> before changing anything and is fully reversible (see
-> [Undo](#undo--uninstall)). If you try it, please
-> [open an issue](https://github.com/aaralsa/f104-simapppro-vibration/issues)
-> and say whether the tile appeared and whether the grips shook in the jet.
-
 The missile with a man in it — now with feedback. This adds the **F-104**
 (Aerges' Starfighter, flyable as the F-104G) to WinWing SimAppPro's vibration
-system, so your WinWing stick and throttle should shake with:
+system, so your WinWing stick and throttle shake with:
 
 - 🌀 **AoA buffet** — worth having in a jet that bites this hard
 - 💥 **Weapon release and cannon fire**
@@ -42,7 +32,7 @@ curves for another jet, a copy of those becomes your starting point.
      edit one SimAppPro file inside Program Files. A backup of that file is
      made automatically first.
 3. SimAppPro restarts by itself. Select **DCS** on the vibration page — the
-   **F-104** tile should now be in the aircraft row.
+   **F-104** tile is now in the aircraft row.
 
 Prefer a terminal? `powershell -ExecutionPolicy Bypass -File .\install.ps1`
 from the extracted folder does the same thing.
@@ -52,9 +42,8 @@ and drag the curves around in the built-in editor.
 
 ## Is this safe?
 
-Healthy question — random scripts from the internet *should* make you pause,
-and this one is untested on top of that. Here's exactly what's going on, and
-how to check it yourself:
+Healthy question — random scripts from the internet *should* make you pause.
+Here's exactly what's going on, and how to check it yourself:
 
 - **The script is ~140 lines and open for you to read.** Right-click
   `install.ps1` → **Edit** opens it in Notepad. Every step is commented in
@@ -101,7 +90,7 @@ Everything is reversible in two minutes:
 
 ## Credits
 
-- Research: aaralsa
+- Research and testing: MichaelJackson3010
 - Reverse engineering done with Claude (Anthropic)
 - Thanks to Aerges for the Starfighter and WinWing for hardware that shakes
 
